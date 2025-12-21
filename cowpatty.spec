@@ -8,6 +8,7 @@ Source0:	http://wirelessdefence.org/Contents/Files/%{name}-%{version}.tgz
 Patch0:		cowpatty-4.6-parallel-build.patch
 Group:		Networking/Other
 URL:		https://cowpatty.sf.net
+BuildRequires:	make
 BuildRequires:	openssl-devel
 BuildRequires:	libpcap-devel
 License:	GPLv2
