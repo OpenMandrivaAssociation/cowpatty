@@ -1,6 +1,6 @@
---- cowpatty-4.6/Makefile~	2009-06-05 18:07:08.000000000 +0000
-+++ cowpatty-4.6/Makefile	2014-08-14 07:36:54.984697989 +0000
-@@ -20,10 +20,10 @@
+--- cowpatty-4.8/Makefile.orig
++++ cowpatty-4.8/Makefile
+@@ -21,10 +21,10 @@
  all: $(PROGOBJ) $(PROG)
  
  cowpatty: common.h md5.c md5.h sha1.h cowpatty.c cowpatty.h sha1.c \

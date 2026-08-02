@@ -2,12 +2,12 @@
 
 Name:		cowpatty
 Summary:	Brute-force dictionary attack against WPA-PSK
-Version:	4.6
-Release:	2
-Source0:	http://wirelessdefence.org/Contents/Files/%{name}-%{version}.tgz
-Patch0:		cowpatty-4.6-parallel-build.patch
+Version:	4.8
+Release:	1
+Source0:	https://github.com/joswr1ght/cowpatty/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tgz
+Patch0:		cowpatty-4.8-parallel-build.patch
 Group:		Networking/Other
-URL:		https://cowpatty.sf.net
+URL:		https://github.com/joswr1ght/cowpatty
 BuildRequires:	make
 BuildRequires:	openssl-devel
 BuildRequires:	libpcap-devel
