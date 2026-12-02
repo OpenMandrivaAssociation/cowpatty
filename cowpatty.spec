@@ -10,7 +10,7 @@ Group:		Networking/Other
 URL:		https://github.com/joswr1ght/cowpatty
 BuildRequires:	make
 BuildRequires:	pkgconfig(openssl)
-BuildRequires:	libpcap-devel
+BuildRequires:	pkgconfig(libpcap)
 License:	GPLv2
 
 %description
