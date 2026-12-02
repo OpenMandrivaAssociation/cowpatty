@@ -9,7 +9,7 @@ Patch0:		cowpatty-4.8-parallel-build.patch
 Group:		Networking/Other
 URL:		https://github.com/joswr1ght/cowpatty
 BuildRequires:	make
-BuildRequires:	openssl-devel
+BuildRequires:	pkgconfig(openssl)
 BuildRequires:	libpcap-devel
 License:	GPLv2
 
